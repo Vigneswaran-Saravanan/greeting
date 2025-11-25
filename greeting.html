@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Greeting</title>
+</head>
+<body>
+    <h1>JavaScript Greeting</h1>
+
+    <script>
+        let now = new Date();
+        document.write("<p>Current date is: "+ now + "</p>");
+
+        let day = now.getDay();
+        document.write("<p>Current day is: "+ day+ "</p>");
+        day = 5;
+        
+        let hour = now.getHours();
+        document.write("<p>The Current hour is: "+ hour + "</p>");
+        hour = 15;
+
+       if(day == 1){
+          document.write("<h2>Do you have a case of the Mondays? </h2>");
+       }
+       else if(day == 5 && hour >12){
+       document.write("<h2> It's almost the weekend! </h2");
+       }
+       else if(day == 6 || day ==0){
+        document.write("<h2> It's almost weekend! </h2> ");
+
+       }
+
+       else if(hour > 12)
+       //else if ( ( day ==2 ))
+       document.write("<h2> Have a good afternoon! </h2> ");
+
+       else{
+         document.write("<h2> Have a good morning!</h2>")
+
+       }
+       
+    </script>
+
+</body>
+</html>
